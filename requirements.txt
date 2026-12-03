@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+beautifulsoup4
+lxml
+scipy
+statsmodels
+scikit-learn
+matplotlib
+jupyter
+truststore
+streamlit
+plotly

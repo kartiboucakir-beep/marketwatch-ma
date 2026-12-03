@@ -1,0 +1,151 @@
+﻿pub_id,date,symbol,doc_type,subject,source,label
+245,2026-07-27 00:00:00,CDM,Communiqués de presse,Résultats financiers du 1er semestre 2026,aleatoire,resultats_semestriels
+462,2026-04-29 00:00:00,AGM,Etats Financiers,Résultats financiers 2025 et CP RFA 2025,aleatoire,resultats_annuels
+1214,2025-02-24 00:00:00,UMR,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2024,aleatoire,indicateurs_trimestriels
+1356,2024-09-30 00:00:00,ADI,Communiqués de presse,Résultats financiers du 1er semestre 2024,aleatoire,resultats_semestriels
+423,2026-05-04 00:00:00,SNA,Communiqués de presse,Avis de convocation à l'AGO du 4 juin 2026,aleatoire,gouvernance_ag
+1351,2024-09-30 00:00:00,BCI,Communiqués de presse,Résultats financiers du 1er semestre 2024,aleatoire,resultats_semestriels
+1815,2024-02-28 00:00:00,MDP,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2023,aleatoire,indicateurs_trimestriels
+1787,2024-02-29 00:00:00,MOX,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2023,aleatoire,indicateurs_trimestriels
+1182,2025-02-28 00:00:00,TQM,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2024,aleatoire,indicateurs_trimestriels
+1181,2025-02-28 00:00:00,LES,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2024,aleatoire,indicateurs_trimestriels
+1858,2023-12-27 00:00:00,IMO,Communiqués de presse,CP relatif à l'annonce d'un investissement total de 180 MDH,aleatoire,acquisition_strategie
+1664,2024-04-30 00:00:00,CIH,Communiqués de presse,Résultats financiers 2023 et avis de convocation à l'AGO du 13 juin 2024,aleatoire,resultats_annuels
+1306,2024-11-15 00:00:00,COL,Communiqués de presse,CP relatif aux indicateurs du 3ème trimestre 2024,aleatoire,indicateurs_trimestriels
+1296,2024-11-26 00:00:00,AFM,Communiqués de presse,CP relatif aux indicateurs du 3ème trimestre 2024,aleatoire,indicateurs_trimestriels
+1019,2025-05-08 00:00:00,DWY,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2025,aleatoire,indicateurs_trimestriels
+1705,2024-04-01 00:00:00,ADI,Communiqués de presse,CP relatif aux résultats financiers 2023,aleatoire,resultats_annuels
+1063,2025-04-28 00:00:00,ATH,Communiqués de presse,Résultats financiers 2024 et avis de convocation à l'AGO du 27 mai 2025,aleatoire,resultats_annuels
+364,2026-05-25 00:00:00,UMR,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2026,aleatoire,indicateurs_trimestriels
+950,2025-05-29 00:00:00,MOX,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2025,aleatoire,indicateurs_trimestriels
+1400,2024-09-20 00:00:00,CFG,Communiqués de presse,Résultats financiers du 1er semestre 2024,aleatoire,resultats_semestriels
+820,2025-08-29 00:00:00,SLF,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2025,aleatoire,indicateurs_trimestriels
+825,2025-08-29 00:00:00,SNP,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2025,aleatoire,indicateurs_trimestriels
+199,2026-08-31 00:00:00,TGC,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2026,aleatoire,indicateurs_trimestriels
+853,2025-08-12 00:00:00,MLE,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2025,aleatoire,indicateurs_trimestriels
+587,2026-02-27 00:00:00,S2M,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2025,aleatoire,indicateurs_trimestriels
+1323,2024-10-29 00:00:00,ALM,Communiqués de presse,L'AMMC vise le prospectus relatif à la fusion-absorption d'Industube,aleatoire,opa_fusion
+582,2026-02-27 00:00:00,MDP,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2025,aleatoire,indicateurs_trimestriels
+410,2026-05-13 00:00:00,ALM,Communiqués de presse,CP post CA du 12 mai 2026,aleatoire,gouvernance_ag
+1445,2024-08-30 00:00:00,RDS,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2024,aleatoire,indicateurs_trimestriels
+1573,2024-05-29 00:00:00,NEJ,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2024,aleatoire,indicateurs_trimestriels
+1577,2024-05-28 00:00:00,MSA,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2024,aleatoire,indicateurs_trimestriels
+1752,2024-03-19 00:00:00,COL,Communiqués de presse,CP relatif aux résultats financiers 2023,aleatoire,resultats_annuels
+926,2025-05-30 00:00:00,SLF,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2025,aleatoire,indicateurs_trimestriels
+1121,2025-03-27 00:00:00,IAM,Communiqués de presse,CP relatif à la signature d'un partenariat avec Inwi,aleatoire,acquisition_strategie
+1435,2024-08-30 00:00:00,EQD,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2024,aleatoire,indicateurs_trimestriels
+1018,2025-05-08 00:00:00,SMI,Communiqués de presse,Avis de convocation à l'AGO du 11 juin 2025,aleatoire,gouvernance_ag
+1795,2024-02-29 00:00:00,SNA,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2023,aleatoire,indicateurs_trimestriels
+1861,2023-12-22 00:00:00,SID,Communiqués de presse,CP post assemblée générale extraordinaire du 22 décembre 2023,aleatoire,gouvernance_ag
+1115,2025-03-28 00:00:00,TMA,Communiqués de presse,CP relatif aux résultats financiers 2024,aleatoire,resultats_annuels
+362,2026-05-25 00:00:00,ADH,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2026,aleatoire,indicateurs_trimestriels
+541,2026-03-27 00:00:00,SOT,Communiqués de presse,CP relatif aux résultats financiers 2025,aleatoire,resultats_annuels
+117,2026-09-30 00:00:00,SID,Communiqués de presse,Résultats financiers du 1er semestre 2026,aleatoire,resultats_semestriels
+394,2026-05-19 00:00:00,MSA,Communiqués de presse,Avis de convocation à l'AGO du 25 juin 2026,aleatoire,gouvernance_ag
+518,2026-03-31 00:00:00,SNP,Communiqués de presse,CP relatif aux résultats financiers 2025,aleatoire,resultats_annuels
+1349,2024-09-30 00:00:00,LHM,Communiqués de presse,Résultats financiers du 1er semestre 2024,aleatoire,resultats_semestriels
+309,2026-06-12 00:00:00,TGC,Communiqués de presse,CP post AGO du 12 juin 2026,aleatoire,gouvernance_ag
+1803,2024-02-29 00:00:00,RDS,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2023,aleatoire,indicateurs_trimestriels
+207,2026-08-31 00:00:00,SBM,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2026,aleatoire,indicateurs_trimestriels
+1211,2025-02-26 00:00:00,AKT,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2024,aleatoire,indicateurs_trimestriels
+441,2026-04-30 00:00:00,MDP,Etats Financiers,Résultats financiers 2025 et CP RFA 2025,aleatoire,resultats_annuels
+1677,2024-04-24 00:00:00,TQM,Communiqués de presse,Avis rectificatif de convocation à l'AGO du 23 mai 2024,aleatoire,gouvernance_ag
+1320,2024-11-01 00:00:00,TGC,Communiqués de presse,Avis de convocation à l'AGO des obligataires du 6 décembre 2024,aleatoire,gouvernance_ag
+1358,2024-09-30 00:00:00,JET,Communiqués de presse,Résultats financiers du 1er semestre 2024,aleatoire,resultats_semestriels
+491,2026-04-17 00:00:00,CIH,Communiqués de presse,Avis de convocation à l'AGO du 20 mai 2026,aleatoire,gouvernance_ag
+1126,2025-03-26 00:00:00,IAM,Etats Financiers,Résultats financiers 2024,aleatoire,resultats_annuels
+1850,2024-02-02 00:00:00,AKT,Communiqués de presse,CP relatif à l'apport d'actifs immobiliers au profit de Syhati Immo SPI,aleatoire,acquisition_strategie
+1317,2024-11-04 00:00:00,MUT,Communiqués de presse,CP relatif aux indicateurs du 3ème trimestre 2024,aleatoire,indicateurs_trimestriels
+1525,2024-06-14 00:00:00,SMI,Communiqués de presse,CP post AGO du 6 juin 2024,aleatoire,gouvernance_ag
+1039,2025-04-30 00:00:00,LBV,Etats Financiers,Résultats financiers 2024 et CP RFA 2024,aleatoire,resultats_annuels
+69,2026-11-03 00:00:00,SRM,Communiqués de presse,CP relatif aux indicateurs du 3ème trimestre 2026,aleatoire,indicateurs_trimestriels
+1227,2025-02-13 00:00:00,DWY,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2024,aleatoire,indicateurs_trimestriels
+363,2026-05-25 00:00:00,MDP,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2026,aleatoire,indicateurs_trimestriels
+779,2025-09-24 00:00:00,CSR,Communiqués de presse,CP relatif aux résultats du 1er semestre 2025,aleatoire,resultats_semestriels
+315,2026-06-08 00:00:00,SAH,Communiqués de presse,Avis de convocation à l'AGE du 8 juillet 2026,aleatoire,gouvernance_ag
+249,2026-07-22 00:00:00,TQM,Communiqués de presse,CP relatif à l'annonce d'une réorganisation stratégique du groupe Taqa Morocco,aleatoire,acquisition_strategie
+183,2026-08-31 00:00:00,S2M,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2026,aleatoire,indicateurs_trimestriels
+977,2025-05-23 00:00:00,ADH,Communiqués de presse,Avis de convocation à l'AGO du 24 juin 2025,aleatoire,gouvernance_ag
+30,2026-11-27 00:00:00,AKT,Communiqués de presse,CP relatif aux indicateurs du 3ème trimestre 2026,aleatoire,indicateurs_trimestriels
+943,2025-05-29 00:00:00,DHO,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2025,aleatoire,indicateurs_trimestriels
+1444,2024-08-30 00:00:00,SLF,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2024,aleatoire,indicateurs_trimestriels
+756,2025-09-29 00:00:00,UMR,Communiqués de presse,CP relatif aux résultats du 1er semestre 2025,aleatoire,resultats_semestriels
+282,2026-06-30 00:00:00,CMT,Communiqués de presse,CP post AGO du 29 juin 2026,aleatoire,gouvernance_ag
+596,2026-02-27 00:00:00,BOA,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2025,aleatoire,indicateurs_trimestriels
+681,2025-11-27 00:00:00,ALM,Communiqués de presse,CP relatif aux indicateurs du 3ème trimestre 2025,aleatoire,indicateurs_trimestriels
+958,2025-05-28 00:00:00,CMA,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2025,aleatoire,indicateurs_trimestriels
+114,2026-09-30 00:00:00,REB,Communiqués de presse,Résultats financiers du 1er semestre 2026,aleatoire,resultats_semestriels
+643,2026-02-02 00:00:00,MOX,Communiqués de presse,CP financier relatif aux résultats 2025,aleatoire,resultats_annuels
+1543,2024-05-31 00:00:00,ADI,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2024,aleatoire,indicateurs_trimestriels
+1807,2024-02-29 00:00:00,S2M,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2023,aleatoire,indicateurs_trimestriels
+495,2026-04-15 00:00:00,SLF,Communiqués de presse,Avis de convocation à l'AGO du 14 mai 2026,aleatoire,gouvernance_ag
+1137,2025-03-21 00:00:00,CMG,Communiqués de presse,CP relatif aux résultats financiers 2024,aleatoire,resultats_annuels
+722,2025-10-09 00:00:00,TQM,Communiqués de presse,CP post conseil de surveillance et nominations,aleatoire,gouvernance_ag
+1066,2025-04-28 00:00:00,COL,Etats Financiers,Résultats financiers 2024,aleatoire,resultats_annuels
+1686,2024-04-18 00:00:00,MNG,Communiqués de presse,CP relatif à la cloture de l'augmentation de capital par apport en numéraire et par compensation de créances,aleatoire,operation_capital
+432,2026-04-30 00:00:00,SID,Etats Financiers,Résultats financiers 2025 et CP RFA 2025,aleatoire,resultats_annuels
+1503,2024-06-28 00:00:00,CIH,Communiqués de presse,CP suite au visa de l'AMMC sur le prospectus relatif à l'augmentation du capital social,aleatoire,operation_capital
+243,2026-07-28 00:00:00,IMO,Communiqués de presse,Avis de convocation à l'AGO réunie extraordinairement du 8 septembre 2026,aleatoire,gouvernance_ag
+629,2026-02-13 00:00:00,ATH,Communiqués de presse,Avis de convocation à l'AGE du 17 mars 2026,aleatoire,gouvernance_ag
+1668,2024-04-29 00:00:00,CSR,Etats Financiers,Résultats financiers 2023,aleatoire,resultats_annuels
+437,2026-04-30 00:00:00,LBV,Etats Financiers,Résultats financiers 2025 et CP RFA 2025,aleatoire,resultats_annuels
+767,2025-09-26 00:00:00,LBV,Etats Financiers,Résultats financiers du 1er semestre 2025,aleatoire,resultats_semestriels
+655,2025-12-12 00:00:00,BCI,Communiqués de presse,CP suite à des éclaircissements relatifs à une cession éventuelle de la participation de BNP Paribas au sein de sa filiale BMCI,aleatoire,opa_fusion
+871,2025-07-23 00:00:00,NKL,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2025,aleatoire,indicateurs_trimestriels
+1344,2024-09-30 00:00:00,BOA,Communiqués de presse,Résultats financiers du 1er semestre 2024,aleatoire,resultats_semestriels
+602,2026-02-26 00:00:00,STR,Communiqués de presse,CP relatif aux indicateurs du 4ème trimestre 2025,aleatoire,indicateurs_trimestriels
+949,2025-05-29 00:00:00,NEJ,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2025,aleatoire,indicateurs_trimestriels
+214,2026-08-28 00:00:00,SLF,Communiqués de presse,CP relatif aux indicateurs du 2ème trimestre 2026,aleatoire,indicateurs_trimestriels
+354,2026-05-26 00:00:00,ATW,Communiqués de presse,CP relatif aux indicateurs du 1er trimestre 2026,aleatoire,indicateurs_trimestriels
+144,2026-09-28 00:00:00,BOA,Communiqués de presse,Résultats financiers du 1er semestre 2026,aleatoire,resultats_semestriels
+876,2025-07-15 00:00:00,BOA,Communiqués de presse,CP post assemblée générale mixte du 24 juin 2025,aleatoire,gouvernance_ag
+75,2026-10-28 00:00:00,SOT,Communiqués de presse,CP relatif à la signature d'un accord portant sur l'acquisition de 100% du capital de Ramo Pharm,rare,acquisition_strategie
+1630,2024-05-10 00:00:00,LBV,Communiqués de presse,Publication d'un erratum relatif à l'avis de convocation à l'AGO du 3 juin 2024,rare,gouvernance_ag
+877,2025-07-15 00:00:00,VCN,Résultats techniques,Résultats de l'introduction en bourse par augmentation de capital,rare,operation_capital
+1403,2024-09-18 00:00:00,CDM,Communiqués de presse,CP relatif à l'adoption d'une nouvelle organisation et nomination d'un nouveau membre du Directoire,rare,gouvernance_ag
+417,2026-05-08 00:00:00,AGM,Communiqués de presse,Avis de convocation rectificatif pour l'AGO du 8 juin 2026,rare,gouvernance_ag
+1851,2024-01-25 00:00:00,SAH,Communiqués de presse,"CP relatif aux résultats de l'Offre Publique d'Achat Obligatoire portant sur les actions de Sanlam Maroc à l'initiative de Sanlam Emerging Markets, Allianz Europe, Sanlam Allianz Africa, et Sanlam Pan Africa Maroc",rare,opa_fusion
+1777,2024-03-04 00:00:00,MNG,Documents d'informations,note d'opération relative à l'augmentation de capital par apport en numéraire et par compensation de créances liquides et exigibles,rare,operation_capital
+1000,2025-05-19 00:00:00,TQM,Communiqués de presse,"CP relatif à la conclusion d'un partenariat stratégique entre le gouvernement du Maroc et Taqa Morocco, Nareva, l'ONEE et le Fonds Mohamed VI",rare,acquisition_strategie
+264,2026-07-09 00:00:00,MSA,Communiqués de presse,CP relatif à la signature des documents de financement d'un crédit long terme par la filiale West Med Container Terminal (WMCT),rare,acquisition_strategie
+1148,2025-03-19 00:00:00,INV,Communiqués de presse,CP relatif à la gouvernance,rare,gouvernance_ag
+268,2026-07-07 00:00:00,RIS,Communiqués de presse,CP suite à la signature d'un compromis de vente relatif à l'acquisition de l'hôtel Bavaro situé à Dakhla,rare,acquisition_strategie
+1793,2024-02-29 00:00:00,BAL,Communiqués de presse,CP relatif à un profit warning sur les résultats 2023,rare,profit_warning
+935,2025-05-30 00:00:00,MDP,Communiqués de presse,Erratum sur l'avis de convocation à l'AGO du 30 juin 2025,rare,gouvernance_ag
+1597,2024-05-24 00:00:00,ARD,Documents d'informations,L'AMMC vise le prospectus relatif à l'augmentation de capital d'Aradei Capital,rare,operation_capital
+59,2026-11-12 00:00:00,WAA,Communiqués de presse,CP relatif à la signature d'un accord avec le groupe Saham en vue d'acquérir La Marocaine Vie,rare,acquisition_strategie
+1470,2024-08-09 00:00:00,ARD,Communiqués de presse,Avis de convocation à l'AGM du 12 septembre 2024,rare,gouvernance_ag
+1679,2024-04-23 00:00:00,DHO,Communiqués de presse,CP relatif à la cession de l'intégralité de sa participation dans la société ISOSIGN,rare,acquisition_strategie
+1243,2024-12-18 00:00:00,BOA,Communiqués de presse,CP relatif à la constatation de la réalisation définitive de l'augmentation de capital,rare,operation_capital
+1508,2024-06-27 00:00:00,LBV,Communiqués de presse,CP relatif à la présentation de la Vision 2028,rare,acquisition_strategie
+253,2026-07-17 00:00:00,T2S,Communiqués de presse,Avis de convocation à l'assemblée générale extraordinaire du 17 aout 2026,rare,gouvernance_ag
+690,2025-11-21 00:00:00,LBV,Communiqués de presse,Avis de convocation à l'AGM du 23 décembre 2025,rare,gouvernance_ag
+303,2026-06-16 00:00:00,SAH,Documents d'informations,L'AMMC vise le prospectus relatif à l'augmentation de capital de Sanlam Maroc par fusion-absorption d'Allianz Maroc,rare,opa_fusion
+328,2026-06-01 00:00:00,CRS,Communiqués de presse,CP relatif à la publication d'un profit warning sur les résultats de l'exercice à cheval 2025-2026,rare,profit_warning
+1474,2024-08-02 00:00:00,ALM,Communiqués de presse,CP post conseil d'administration du 29 juillet 2024,rare,gouvernance_ag
+296,2026-06-22 00:00:00,DRI,Communiqués de presse,CP relatif à la réalisation définitive de l'acquisition des actifs industriels et fonciers de la société Les grandes Semouleries du Maroc (GSM),rare,acquisition_strategie
+634,2026-02-10 00:00:00,RIS,Résultats techniques,Résultats techniques de l'augmentation de capital,rare,operation_capital
+424,2026-05-04 00:00:00,LBV,Communiqués de presse,CP relatif à l'annonce d'un projet de fusion entre LabelVie SA et Retail Holding SA,rare,opa_fusion
+973,2025-05-23 00:00:00,CFG,Documents d'informations,L'AMMC vise le prospectus relatif à l'émission d'un emprunt obligataire subordonné,rare,operation_capital
+1845,2024-02-14 00:00:00,SRM,Communiqués de presse,CP relatif à la publication d'un profit warning sur les résultats 2023,rare,profit_warning
+685,2025-11-26 00:00:00,SOT,Communiqués de presse,CP post AGE du 24 novembre 2025,rare,gouvernance_ag
+1619,2024-05-17 00:00:00,CDM,Communiqués de presse,"CP relatif à l'acquisition de 33,33% de Crédit du Maroc Leasing et Factoring",rare,acquisition_strategie
+1315,2024-11-05 00:00:00,CMT,Communiqués de presse,Avis de convocation à l'AGM du 5 décembre 2024,rare,gouvernance_ag
+1235,2025-01-08 00:00:00,MNG,Communiqués de presse,CP relatif à la finalisation de la cession de la compagnie minière d'Oumejrane,rare,acquisition_strategie
+267,2026-07-08 00:00:00,CIH,Documents d'informations,l'AMMC vise le prospectus relatif à l’augmentation du capital social par apport en numéraire avec suppression du DPS,rare,operation_capital
+468,2026-04-29 00:00:00,LBV,Communiqués de presse,Avis de convocation à l'AGO du 1er juin 2026,rare,gouvernance_ag
+1402,2024-09-18 00:00:00,LES,Communiqués de presse,Avis de convocation à l'AGE du 18 octobre 2024,rare,gouvernance_ag
+324,2026-06-02 00:00:00,CIH,Communiqués de presse,CP post AGE du 22 mai 2026,rare,gouvernance_ag
+488,2026-04-20 00:00:00,NKL,Communiqués de presse,CP relatif à l'AGO du 29 avril 2026,rare,gouvernance_ag
+1827,2024-02-27 00:00:00,IAM,Communiqués de presse,Avis de convocation à l'AGO du 28 mars 2024,rare,gouvernance_ag
+802,2025-09-11 00:00:00,CRS,Communiqués de presse,CP post AGO du 10 septembre 2025,rare,gouvernance_ag
+250,2026-07-22 00:00:00,FBR,Communiqués de presse,CP relatif à la signature d'un partenariat stratégique entre Fenie Brossette et Stellantis,rare,acquisition_strategie
+230,2026-08-04 00:00:00,CIH,Résultats techniques,Résultats techniques de l'augmentation de capital,rare,operation_capital
+235,2026-08-03 00:00:00,SNA,Communiqués de presse,CP post AGO réunie extraordinairement du 31 juillet 2026,rare,gouvernance_ag
+882,2025-07-04 00:00:00,TGC,Documents d'informations,L'AMMC vise le document de référence relatif à l'augmentation de capital de TGCC SA,rare,operation_capital
+396,2026-05-18 00:00:00,TMA,Communiqués de presse,Avis de convocation rectificatif pour l'AGO du 4 juin 2026,rare,gouvernance_ag
+1332,2024-10-11 00:00:00,PRO,Communiqués de presse,Avis de convocation à l'AGO du 13 novembre 2024,rare,gouvernance_ag
+1487,2024-07-17 00:00:00,AKT,Résultats techniques,Résultats techniques de l'augmentation de capital en numéraire,rare,operation_capital
+1696,2024-04-09 00:00:00,LES,Communiqués de presse,CP relatif à la nomination d'un nouveau président du conseil d'administration,rare,gouvernance_ag
+619,2026-02-23 00:00:00,RIS,Communiqués de presse,CP relatif à l'augmentation de capital réservée aux dirigeants éligibles de la société et de ses filiales,rare,operation_capital
+1406,2024-09-13 00:00:00,CMA,Communiqués de presse,CP relatif à la signature d'un accord stratégique pour l'acquistion d'Asment Temara,rare,acquisition_strategie
