@@ -7,6 +7,8 @@ Détection d'anomalies de cours et de volumes autour des publications des émett
 
 **Avertissement** : projet académique et personnel, sans lien avec l'AMMC ni avec la Bourse de Casablanca. Il repose uniquement sur des données publiques, qui ne sont pas redistribuées dans ce dépôt : les scripts de `src/` les téléchargent. Les « alertes » et « cas » mentionnés sont des anomalies statistiques, pas des constats d'infraction.
 
+![Tableau de bord MarketWatch-MA : vue d'ensemble et épisodes d'alerte prioritaires](reports/dashboard.png)
+
 ## Modules
 1. **Données** : cours et volumes journaliers, indice MASI, communiqués des émetteurs.
 2. **NLP** : classification des communiqués (résultats, augmentation de capital, OPA, dividende…).
